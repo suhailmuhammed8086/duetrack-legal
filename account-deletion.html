@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Deletion Guide - DueTrack</title>
+  <meta name="description" content="Detailed instructions and policy regarding account deletion, data erasure, and multi-device session handling in DueTrack.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-title">
+        DueTrack <span class="brand-badge">Legal</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="account-deletion.html" class="active">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="content-container">
+    <section class="doc-header">
+      <h1 class="doc-title">Account Deletion Policy & Guide</h1>
+      <p class="doc-subtitle">How to permanently delete your DueTrack account and understand complete data erasure.</p>
+      <div class="meta-info">
+        <span>Effective Date: May 1, 2024</span>
+        <span>Last Updated: May 1, 2024</span>
+        <span>App Package: <code>com.astaTheDev.duetrack</code></span>
+      </div>
+    </section>
+
+    <div class="card card-highlight">
+      <p>
+        At <strong>DueTrack</strong>, we respect your data privacy and give you full control over your personal account. You can permanently delete your DueTrack account and all associated cloud and local transaction data directly from within the Android application at any time.
+      </p>
+    </div>
+
+    <h2>1. In-App Account Deletion Procedure</h2>
+    <p>To delete your account directly inside the DueTrack application, follow these steps:</p>
+
+    <div class="card card-elevated">
+      <h3>Step-by-Step Instructions:</h3>
+      <ol style="margin-bottom: 0; padding-left: 20px;">
+        <li>Open the <strong>DueTrack</strong> app on your Android device.</li>
+        <li>Tap the <strong>Profile</strong> icon in the top navigation bar.</li>
+        <li>Scroll to the bottom of the Profile screen and tap the red <strong>Delete Account</strong> button.</li>
+        <li>Review the initial account deletion warning screen and tap <strong>Proceed to Verification</strong>.</li>
+        <li>
+          <strong>Identity Verification:</strong>
+          <ul>
+            <li><strong>Email/Password Users:</strong> Enter your current account password to re-authenticate.</li>
+            <li><strong>Google Sign-In Users:</strong> Complete Google re-authentication.</li>
+          </ul>
+        </li>
+        <li>Confirm deletion. DueTrack will execute cloud cleanup, auth deletion, and local database erasure automatically.</li>
+      </ol>
+    </div>
+
+    <h2>2. Identity Verification Requirement</h2>
+    <p>
+      Because account deletion is a permanent and non-reversible action, Firebase Authentication requires recent credential re-authentication before proceeding. This security check ensures that unauthorized individuals holding your unlocked phone cannot maliciously destroy your account records.
+    </p>
+
+    <h2>3. Summary of Data Deleted</h2>
+    <p>When you complete the account deletion process, the following data is <strong>permanently and immediately deleted</strong>:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data Category</th>
+          <th>Storage Location</th>
+          <th>Deletion Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Authentication Record</strong></td>
+          <td>Firebase Authentication</td>
+          <td>Permanently Deleted</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Transactions</strong></td>
+          <td>Cloud Firestore (<code>users/{userId}/transactions</code>)</td>
+          <td>Permanently Deleted</td>
+        </tr>
+        <tr>
+          <td><strong>Cloud Tombstones</strong></td>
+          <td>Cloud Firestore (<code>users/{userId}/deletedIds</code>)</td>
+          <td>Permanently Deleted</td>
+        </tr>
+        <tr>
+          <td><strong>Sync Metadata</strong></td>
+          <td>Cloud Firestore (<code>users/{userId}/sync_metadata</code>)</td>
+          <td>Permanently Deleted</td>
+        </tr>
+        <tr>
+          <td><strong>Local Transactions & Recycle Bin</strong></td>
+          <td>Android Room SQLite Database</td>
+          <td>Wiped Immediately</td>
+        </tr>
+        <tr>
+          <td><strong>Local Preferences</strong></td>
+          <td>Android Jetpack DataStore</td>
+          <td>User Data Wiped</td>
+        </tr>
+        <tr>
+          <td><strong>Scheduled Reminders</strong></td>
+          <td>Android Alarm/Notification Manager</td>
+          <td>All Alarms Cancelled</td>
+        </tr>
+        <tr>
+          <td><strong>Background Sync Jobs</strong></td>
+          <td>Android WorkManager</td>
+          <td>All Work Cancelled</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Multi-Device Session Invalidation</h2>
+    <p>
+      DueTrack supports signing into the same account across multiple Android devices. To prevent an old or secondary logged-in device from accidentally resurrecting deleted data by uploading local cached records:
+    </p>
+    <ul>
+      <li>Before every synchronization task, DueTrack verifies the current Firebase user token and Firestore account status.</li>
+      <li>If an account deletion is detected, the secondary device <strong>immediately aborts synchronization</strong> before any upload takes place.</li>
+      <li>The secondary device cancels all active WorkManager sync tasks and reminder alarms.</li>
+      <li>The secondary device wipes its local Room database tables and DataStore user preferences.</li>
+      <li>The secondary device logs out the user and displays an alert: <code>"Your account is no longer available. Please sign in with another account."</code></li>
+    </ul>
+
+    <h2>5. Alternative Deletion Request Method</h2>
+    <p>
+      If you are unable to access the DueTrack Android application (for example, if your phone is lost or broken) and wish to request manual deletion of your account and cloud data, you can submit an email request.
+    </p>
+
+    <div class="card card-elevated">
+      <h3>Email Deletion Request Guidelines:</h3>
+      <p>Send an email from the address registered with your DueTrack account to:</p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder-badge">[SUPPORT_EMAIL]</span></a><br>
+        <strong>Subject Line:</strong> <code>DueTrack Account Deletion Request</code>
+      </p>
+      <p>
+        Please include your full registered email address. Manual email deletion requests are processed within <strong>7 business days</strong> after identity verification.
+      </p>
+    </div>
+
+    <h2>6. Data Retention Policy</h2>
+    <p>
+      <strong>No Post-Deletion Retention:</strong> DueTrack does not retain backup copies or archives of your financial or transaction records after account deletion is completed.
+    </p>
+    <p>
+      <em>Note:</em> Anonymous, aggregated app analytics events logged prior to account deletion (such as screen view counts or feature usage metrics) do not contain personally identifiable transaction details and are subject to Google Analytics standard retention policies.
+    </p>
+
+    <h2>7. Contact Support</h2>
+    <p>If you encounter issues during account deletion or have questions regarding data privacy, contact us at:</p>
+    <div class="card card-elevated">
+      <p>
+        <strong>Developer/Entity:</strong> <span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span><br>
+        <strong>Support Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder-badge">[SUPPORT_EMAIL]</span></a><br>
+        <strong>Location:</strong> <span class="placeholder-badge">[PHYSICAL_ADDRESS_OR_LOCATION]</span>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 <span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span>. All rights reserved. | DueTrack Android App</p>
+  </footer>
+
+</body>
+</html>
