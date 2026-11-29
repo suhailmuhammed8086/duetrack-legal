@@ -3,227 +3,779 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for DueTrack explaining how account information, transaction records, voice commands, and personal data are handled.">
+  <meta name="robots" content="index, follow">
   <title>Privacy Policy - DueTrack</title>
-  <meta name="description" content="Privacy Policy for DueTrack describing how personal information, transaction records, voice commands, and account data are processed.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="brand-link">
-        DueTrack <span class="brand-badge">Legal</span>
-      </a>
-      <nav class="nav-menu">
-        <a href="index.html">Overview</a>
-        <a href="privacy-policy.html" class="active">Privacy Policy</a>
-        <a href="terms-of-service.html">Terms of Service</a>
-        <a href="account-deletion.html">Account Deletion</a>
-      </nav>
-    </div>
-  </header>
+<header class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="brand-link">
+      DueTrack <span class="brand-badge">Legal</span>
+    </a>
+    <nav class="nav-menu">
+      <a href="index.html">Overview</a>
+      <a href="privacy-policy.html" class="active">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+      <a href="account-deletion.html">Account Deletion</a>
+    </nav>
+  </div>
+</header>
 
-  <main class="main-container">
-    <section class="page-header">
-      <h1 class="page-title">Privacy Policy</h1>
-      <p class="page-subtitle">Understand how DueTrack collects, uses, synchronizes, and protects your personal information and transaction records.</p>
-      <div class="meta-bar">
-        <span>Effective Date: <span class="placeholder">[EFFECTIVE_DATE]</span></span>
-        <span>Developer: <span class="placeholder">[DEVELOPER_NAME]</span></span>
-      </div>
-    </section>
+<main class="main-container">
 
-    <!-- 1. Introduction -->
-    <h2>1. Introduction</h2>
-    <div class="card card-highlight">
-      <p>
-        <strong>DueTrack</strong> is a personal financial tracking application developed by <span class="placeholder">[DEVELOPER_NAME]</span> ("we", "us", or "our"). DueTrack helps you record and manage personal informal loans and debts (money lent to or borrowed from acquaintances, friends, and family).
-      </p>
-      <p>
-        This Privacy Policy explains what information we collect when you use the DueTrack Android application, why we process it, how it is stored and synchronized, and your choices regarding your data.
-      </p>
-    </div>
-
-    <!-- 2. Information We Collect -->
-    <h2>2. Information We Collect</h2>
-    <p>We process information that you provide directly, data generated through your use of DueTrack, and technical details required to maintain your account and synchronization.</p>
-
-    <h3>A. Account and Registration Information</h3>
-    <ul>
-      <li><strong>Email Address & Password:</strong> When you register an account using Email and Password, we collect your email address and a secure authentication token managed through Firebase Authentication.</li>
-      <li><strong>Google Account Information:</strong> If you choose to sign in using Google Sign-In, we receive your Google account email address, unique account identifier, and basic profile name provided by Google Identity services.</li>
-      <li><strong>Account Identifier:</strong> A unique user identifier assigned to your account to keep your records isolated from other users.</li>
-    </ul>
-
-    <h3>B. Transaction Records</h3>
-    <p>When you use DueTrack to keep track of personal lending and borrowing, you enter the following details:</p>
-    <ul>
-      <li><strong>Person Names:</strong> The names of individuals you lend money to or borrow money from.</li>
-      <li><strong>Amounts & Currency:</strong> Transaction amounts and your selected display currency preference.</li>
-      <li><strong>Descriptions & Reasons:</strong> Optional notes or context regarding the transaction.</li>
-      <li><strong>Dates & Timestamps:</strong> Creation dates, borrowed/lent dates, repayment due dates, and update timestamps.</li>
-      <li><strong>Repayment Status:</strong> Status indicators showing whether an item is pending, overdue, or marked as paid.</li>
-      <li><strong>Recycle Bin Items:</strong> Records you move to the in-app recycle bin prior to permanent removal.</li>
-    </ul>
-
-    <h3>C. Voice Inputs and AI Processing</h3>
-    <p>DueTrack includes an optional voice assistant feature that allows you to add transactions hands-free:</p>
-    <ul>
-      <li><strong>Microphone Permission:</strong> Access to your microphone is requested only when you tap the voice recording button on the Home screen.</li>
-      <li><strong>Temporary Audio Recording:</strong> Voice audio is captured as a temporary local audio file on your device.</li>
-      <li><strong>AI Extraction:</strong> The temporary audio snippet is processed using <strong>Google Firebase AI (Gemini model)</strong> to extract structured fields (such as person name, amount, loan type, and description).</li>
-      <li><strong>Audio Handling:</strong> Audio recordings are temporary local cache files and are removed after processing. Neither raw audio recordings nor voice transcripts are saved permanently in cloud databases.</li>
-    </ul>
-
-    <h3>D. Technical and Usage Information</h3>
-    <ul>
-      <li><strong>Device Settings & Preferences:</strong> Your selected currency, theme mode (Dark/Light), filter/sort preferences, and setting checks (such as checking if automatic date & time is enabled for conflict-free sync).</li>
-      <li><strong>Anonymous Analytics:</strong> App usage metrics (such as screen views, filter selections, and feature usage) collected through Firebase Analytics to help improve application stability and features.</li>
-      <li><strong>App Integrity Verification:</strong> Security tokens verified through Firebase App Check (Play Integrity) to prevent fraudulent requests and unauthorized API access.</li>
-    </ul>
-
-    <!-- 3. How We Use Your Information -->
-    <h2>3. How We Use Your Information</h2>
-    <p>We process your information for the following purposes:</p>
-    <ul>
-      <li><strong>Core Functionality:</strong> Displaying, updating, and managing your personal lending and borrowing records.</li>
-      <li><strong>Account Administration:</strong> Authenticating your identity and maintaining secure access to your account.</li>
-      <li><strong>Cloud Synchronization:</strong> Backing up and syncing your records seamlessly across your logged-in devices.</li>
-      <li><strong>Voice Command Interpretation:</strong> Converting spoken voice commands into structured transaction entries.</li>
-      <li><strong>Repayment Notifications:</strong> Triggering local Android system notifications for upcoming repayment due dates.</li>
-      <li><strong>Application Security:</strong> Validating session state and protecting your account from unauthorized access.</li>
-    </ul>
-
-    <!-- 4. Cloud Storage and Synchronization -->
-    <h2>4. Cloud Storage and Synchronization</h2>
-    <p>DueTrack combines local device storage with cloud synchronization to ensure availability and offline support:</p>
-    <ul>
-      <li><strong>Local Storage:</strong> Your active transactions, recycle bin entries, and settings are saved locally on your Android device so you can view and edit records while offline.</li>
-      <li><strong>Cloud Backup & Sync:</strong> When an internet connection is available, your records automatically synchronize with Google Cloud Firestore, allowing you to access your data across multiple devices.</li>
-      <li><strong>Offline Usage & Sync Delays:</strong> Changes made while offline are saved locally and synced automatically when your device reconnects to the internet. If multiple devices modify records simultaneously, the most recently updated entry takes precedence.</li>
-    </ul>
-
-    <!-- 5. AI and Voice Processing -->
-    <h2>5. AI and Voice Processing</h2>
-    <div class="card card-elevated">
-      <p>
-        The voice assistant feature is entirely optional. When you choose to use voice entry:
-      </p>
-      <ol>
-        <li>DueTrack records a short audio clip while you speak.</li>
-        <li>The audio clip is securely transmitted to <strong>Google Cloud / Firebase AI (Gemini model)</strong> for automated parsing.</li>
-        <li>The AI service extracts key fields (such as person name, amount, and reason) and returns them to DueTrack to create a draft transaction entry.</li>
-        <li>The temporary audio clip on your device is deleted after processing.</li>
-      </ol>
-      <p>
-        Voice processing is subject to <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">Google Cloud Privacy Notice</a>.
-      </p>
-    </div>
-
-    <!-- 6. Third-Party Services -->
-    <h2>6. Third-Party Services</h2>
-    <p>DueTrack integrates trusted third-party services provided by Google to handle authentication, database storage, AI processing, and analytics:</p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Service Provider</th>
-          <th>Purpose in DueTrack</th>
-          <th>Privacy Documentation</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Google Firebase Authentication</strong></td>
-          <td>Managing user registration, sign-in, and account identity.</td>
-          <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></td>
-        </tr>
-        <tr>
-          <td><strong>Google Firebase Cloud Firestore</strong></td>
-          <td>Cloud database storage and multi-device synchronization.</td>
-          <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firestore Data Security</a></td>
-        </tr>
-        <tr>
-          <td><strong>Google Firebase AI (Gemini API)</strong></td>
-          <td>Processing spoken voice commands into draft transaction entries.</td>
-          <td><a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">Google Cloud Privacy</a></td>
-        </tr>
-        <tr>
-          <td><strong>Google Firebase Analytics</strong></td>
-          <td>Measuring anonymous app usage trends and screen views.</td>
-          <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td>
-        </tr>
-        <tr>
-          <td><strong>Google Play Integrity / App Check</strong></td>
-          <td>Verifying application binary authenticity and preventing abuse.</td>
-          <td><a href="https://developer.android.com/google/play/integrity" target="_blank" rel="noopener">Play Integrity Overview</a></td>
-        </tr>
-      </tbody>
-    </table>
-
-    <!-- 7. Data Security -->
-    <h2>7. Data Security</h2>
-    <p>
-      We implement standard industry measures to safeguard your information. All communications between DueTrack and cloud servers use encrypted HTTPS/TLS connections. Cloud database access is restricted so that authenticated users can access only their own records.
+  <section class="page-header">
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="page-subtitle">
+      Understand what information DueTrack handles, how it is used,
+      where it is stored, and the choices available to you.
     </p>
+    <div class="meta-bar">
+      <span>Effective Date: 29 November 2026</span>
+      <span>Developer: Muhammed Suhail</span>
+    </div>
+  </section>
+
+  <!-- 1. Introduction -->
+  <h2>1. Introduction</h2>
+
+  <div class="card card-highlight">
     <p>
-      <em>Security Notice:</em> Although we take reasonable steps to protect your data, no mobile app or internet storage method can guarantee complete protection against all security risks. You are responsible for keeping your device and account login credentials secure.
+      <strong>DueTrack</strong> is a personal money lending and
+      borrowing tracker developed by <strong>Muhammed Suhail</strong>
+      ("I", "me", or "the developer").
     </p>
 
-    <!-- 8. Data Retention and Account Deletion -->
-    <h2>8. Data Retention and Account Deletion</h2>
-    <p><strong>8.1 Data Retention:</strong> Your transaction records and account details are retained in the cloud as long as your DueTrack account remains active.</p>
-
-    <p><strong>8.2 Deleting Individual Records:</strong> You can edit or delete individual transactions at any time. Deleted records are moved to the in-app Recycle Bin where they can be restored or permanently erased.</p>
-
-    <p><strong>8.3 Permanent Account Deletion:</strong> You can permanently delete your DueTrack account and all associated cloud and local data at any time via <code>Profile -> Delete Account</code>.</p>
-
-    <p>When you confirm account deletion:</p>
-    <ul>
-      <li>All cloud transaction records and sync metadata are permanently deleted from Cloud Firestore.</li>
-      <li>Your authentication profile is deleted from Firebase Authentication.</li>
-      <li>Local transaction records, recycle bin items, and preferences are wiped from your device.</li>
-      <li>Active secondary sessions on other devices automatically invalidate and sign out during their next sync check.</li>
-    </ul>
-    <p>For detailed steps, please read our <a href="account-deletion.html">Account Deletion Guide</a>.</p>
-
-    <!-- 9. Your Rights and Choices -->
-    <h2>9. Your Rights and Choices</h2>
-    <p>You have full control over your personal data within DueTrack:</p>
-    <ul>
-      <li><strong>View & Edit Records:</strong> You can view, modify, or update any transaction detail within the app.</li>
-      <li><strong>Delete Data & Account:</strong> You can clear individual items or delete your entire account.</li>
-      <li><strong>Manage Permissions:</strong> You can enable or disable Microphone or Notification permissions at any time in Android System Settings.</li>
-      <li><strong>Contact Developer:</strong> You can reach out with questions regarding your privacy rights.</li>
-    </ul>
-
-    <!-- 10. Children's Privacy -->
-    <h2>10. Children's Privacy</h2>
     <p>
-      DueTrack is designed for general audiences and is not directed at children under 13 years of age (or applicable age in your jurisdiction). We do not knowingly collect personal information from children. If you become aware that a child has created an account without parental consent, please contact us so we can delete the account.
+      This Privacy Policy explains what information is handled
+      when you use the DueTrack Android application ("DueTrack"
+      or the "Application"), why it is used, how it is stored
+      and processed, and the choices available to you.
     </p>
 
-    <!-- 11. Changes to This Policy -->
-    <h2>11. Changes to This Policy</h2>
     <p>
-      We may update this Privacy Policy from time to time to reflect changes in our application, legal requirements, or service providers. Updated versions will be published on this page with an updated effective date.
+      By using DueTrack, you acknowledge this Privacy Policy.
+      Where applicable law requires consent for particular
+      processing activities, that consent will be requested
+      separately or through the relevant feature or permission.
+    </p>
+  </div>
+
+  <!-- 2. Information We Handle -->
+  <h2>2. Information We Handle</h2>
+
+  <p>
+    Depending on the features you use, DueTrack may handle
+    information that you provide, information associated
+    with your account, and technical information generated
+    through your use of the Application.
+  </p>
+
+  <h3>2.1 Account and Registration Information</h3>
+
+  <ul>
+    <li>
+      <strong>Email Address:</strong>
+      Your email address when you register or sign in using
+      email and password.
+    </li>
+
+    <li>
+      <strong>Google Account Information:</strong>
+      If you choose Google Sign-In, basic account information
+      made available through Google Identity services, such
+      as your email address and profile name.
+    </li>
+
+    <li>
+      <strong>Account Identifier:</strong>
+      A unique identifier associated with your account,
+      used to associate your records with your account.
+    </li>
+  </ul>
+
+  <p>
+    Account authentication is provided through Firebase
+    Authentication. Your password credentials are handled
+    by the authentication provider. DueTrack uses the
+    authentication information returned by the provider
+    to manage your signed-in session.
+  </p>
+
+  <h3>2.2 Transaction Records</h3>
+
+  <p>
+    When you use DueTrack to record money you have lent
+    or borrowed, the Application may handle:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Person Names:</strong>
+      Names or labels of individuals involved in a transaction.
+    </li>
+
+    <li>
+      <strong>Amounts and Currency:</strong>
+      Transaction amounts and your selected currency.
+    </li>
+
+    <li>
+      <strong>Descriptions and Reasons:</strong>
+      Optional notes or descriptions you add to a transaction.
+    </li>
+
+    <li>
+      <strong>Dates and Timestamps:</strong>
+      Transaction dates, creation and update timestamps,
+      and repayment due dates.
+    </li>
+
+    <li>
+      <strong>Repayment Status:</strong>
+      Information indicating whether a transaction is
+      pending, overdue, or marked as paid.
+    </li>
+
+    <li>
+      <strong>Deleted or Recovered Records:</strong>
+      Information associated with records you delete,
+      restore, or otherwise manage through the Application.
+    </li>
+  </ul>
+
+  <p>
+    This information is used to display, organize, manage,
+    and synchronize your personal transaction records.
+  </p>
+
+  <h3>2.3 Voice Input and AI Processing</h3>
+
+  <p>
+    DueTrack includes an optional voice assistant that can
+    help you create transaction entries using spoken instructions.
+    If you choose to use this feature:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Microphone Permission:</strong>
+      The Application requests microphone access when you
+      choose to use the voice recording feature.
+    </li>
+
+    <li>
+      <strong>Temporary Audio Recording:</strong>
+      Your spoken instruction is captured as a temporary
+      audio file on your device.
+    </li>
+
+    <li>
+      <strong>AI Processing:</strong>
+      The audio input is sent to Google's AI services
+      through the Firebase AI integration to interpret
+      the instruction and extract transaction details.
+    </li>
+
+    <li>
+      <strong>Generated Information:</strong>
+      The AI service may return structured information
+      such as a person's name, amount, transaction type,
+      date, or description. This information is presented
+      for your review before you save a transaction.
+    </li>
+
+    <li>
+      <strong>Temporary Audio Handling:</strong>
+      The Application is designed to remove its temporary
+      audio file after processing. Raw audio recordings
+      and voice transcripts are not intended to be stored
+      as permanent transaction records in DueTrack's
+      cloud database.
+    </li>
+  </ul>
+
+  <p>
+    AI processing is optional. You can enter transaction
+    information manually without using the voice assistant.
+  </p>
+
+  <h3>2.4 App Preferences and Settings</h3>
+
+  <p>
+    DueTrack may store preferences you select while using
+    the Application, including:
+  </p>
+
+  <ul>
+    <li>Selected currency.</li>
+    <li>Theme and display preferences.</li>
+    <li>Transaction filter and sorting preferences.</li>
+    <li>Walkthrough and onboarding preferences.</li>
+    <li>Other settings related to Application behavior.</li>
+  </ul>
+
+  <h3>2.5 Technical, Usage, and Security Information</h3>
+
+  <p>
+    Depending on the services enabled in DueTrack, the
+    Application and its service providers may process
+    certain technical, usage, and security-related
+    information, including:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Usage Information:</strong>
+      Application events, such as screen views and
+      interactions with certain features, through
+      Firebase Analytics.
+    </li>
+
+    <li>
+      <strong>Technical Information:</strong>
+      Information needed to operate, maintain, and
+      troubleshoot the Application and its services.
+    </li>
+
+    <li>
+      <strong>Security Information:</strong>
+      App integrity verification information processed
+      through Firebase App Check and Google Play Integrity
+      to help protect backend services from unauthorized
+      or fraudulent requests.
+    </li>
+  </ul>
+
+  <!-- 3. How Information Is Used -->
+  <h2>3. How We Use Information</h2>
+
+  <p>
+    Information handled by DueTrack is used for purposes
+    such as:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Application Functionality:</strong>
+      Creating, displaying, editing, and managing your
+      transaction records.
+    </li>
+
+    <li>
+      <strong>Account Management:</strong>
+      Registering users, authenticating accounts, and
+      maintaining signed-in sessions.
+    </li>
+
+    <li>
+      <strong>Cloud Synchronization:</strong>
+      Synchronizing your records across supported devices
+      associated with your account.
+    </li>
+
+    <li>
+      <strong>Voice Assistant:</strong>
+      Interpreting spoken instructions and preparing
+      transaction details for your review.
+    </li>
+
+    <li>
+      <strong>Reminders:</strong>
+      Providing local notifications for transaction
+      due dates.
+    </li>
+
+    <li>
+      <strong>Application Security:</strong>
+      Protecting accounts and associated services from
+      unauthorized access and misuse.
+    </li>
+
+    <li>
+      <strong>Improvement and Diagnostics:</strong>
+      Understanding feature usage, identifying technical
+      issues, and improving Application reliability.
+    </li>
+  </ul>
+
+  <!-- 4. Local and Cloud Storage -->
+  <h2>4. Local Storage and Cloud Synchronization</h2>
+
+  <p>
+    DueTrack uses local device storage and cloud services
+    to support transaction management and synchronization.
+  </p>
+
+  <h3>4.1 Local Storage</h3>
+
+  <p>
+    Transaction records and certain Application settings
+    are stored locally on your Android device. This allows
+    you to access and manage supported information even
+    when an internet connection is unavailable.
+  </p>
+
+  <p>
+    Locally stored information may remain on your device
+    until you delete it, clear the Application's data,
+    uninstall the Application, or complete an applicable
+    account deletion process.
+  </p>
+
+  <h3>4.2 Cloud Storage</h3>
+
+  <p>
+    If you use an account and cloud synchronization,
+    your account-related and transaction information
+    may be stored and processed through Google Cloud
+    Firestore.
+  </p>
+
+  <p>
+    Cloud storage allows supported records to be
+    synchronized and accessed across devices signed
+    in to your account.
+  </p>
+
+  <h3>4.3 Offline Usage and Synchronization</h3>
+
+  <p>
+    Changes made while offline are stored locally and
+    may be synchronized when your device reconnects
+    to the internet.
+  </p>
+
+  <p>
+    When multiple devices modify the same records,
+    synchronization behavior may depend on the order
+    and timing of updates received by the cloud service.
+    Incorrect device date and time settings may also
+    affect timestamp accuracy and synchronization.
+  </p>
+
+  <p>
+    Cloud synchronization depends on internet connectivity
+    and the availability of third-party services. Delays
+    or temporary interruptions may occur.
+  </p>
+
+  <!-- 5. AI and Voice Processing -->
+  <h2>5. AI and Voice Processing</h2>
+
+  <div class="card card-elevated">
+    <p>
+      The voice assistant is optional. When you choose
+      to use it, the processing flow is generally as follows:
     </p>
 
-    <!-- 12. Contact Us -->
-    <h2>12. Contact Us</h2>
-    <p>If you have questions, feedback, or privacy requests concerning this Privacy Policy, please contact:</p>
-    <div class="card card-elevated">
-      <p>
-        <strong>Developer:</strong> <span class="placeholder">[DEVELOPER_NAME]</span><br>
-        <strong>Support Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder">[SUPPORT_EMAIL]</span></a><br>
-        <strong>Location:</strong> <span class="placeholder">[BUSINESS_ADDRESS_IF_APPLICABLE]</span>
-      </p>
-    </div>
-  </main>
+    <ol>
+      <li>
+        DueTrack records your spoken instruction after
+        you activate the voice recording feature.
+      </li>
 
-  <footer>
-    <p>&copy; DueTrack | <span class="placeholder">[DEVELOPER_NAME]</span>. All rights reserved.</p>
-  </footer>
+      <li>
+        The audio input is transmitted to Google's AI
+        services through the Firebase AI integration
+        for interpretation.
+      </li>
+
+      <li>
+        The AI service extracts relevant transaction
+        details and returns structured information
+        to DueTrack.
+      </li>
+
+      <li>
+        DueTrack presents the generated information
+        for you to review before saving it.
+      </li>
+
+      <li>
+        The Application is designed to remove the
+        temporary audio file after processing.
+      </li>
+    </ol>
+
+    <p>
+      AI-generated information may be inaccurate.
+      You are responsible for checking the generated
+      transaction details before saving them.
+    </p>
+
+    <p>
+      Voice processing is also subject to the applicable
+      Google service terms and privacy documentation:
+      <a href="https://cloud.google.com/terms/cloud-privacy-notice"
+         target="_blank" rel="noopener noreferrer">
+        Google Cloud Privacy Notice
+      </a>.
+    </p>
+  </div>
+
+  <!-- 6. Third-Party Services -->
+  <h2>6. Third-Party Services</h2>
+
+  <p>
+    DueTrack relies on third-party services, primarily
+    Google services, to provide account authentication,
+    cloud storage, AI processing, analytics, and security
+    functionality.
+  </p>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Service Provider</th>
+      <th>Purpose in DueTrack</th>
+      <th>Privacy Documentation</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr>
+      <td><strong>Firebase Authentication</strong></td>
+      <td>
+        Account registration, sign-in, and account identity.
+      </td>
+      <td>
+        <a href="https://firebase.google.com/support/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Firebase Privacy
+        </a>
+      </td>
+    </tr>
+
+    <tr>
+      <td><strong>Cloud Firestore</strong></td>
+      <td>
+        Cloud storage and synchronization of transaction records.
+      </td>
+      <td>
+        <a href="https://firebase.google.com/support/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Firebase Privacy
+        </a>
+      </td>
+    </tr>
+
+    <tr>
+      <td><strong>Firebase AI / Google Gemini</strong></td>
+      <td>
+        Processing spoken instructions and generating
+        draft transaction details.
+      </td>
+      <td>
+        <a href="https://cloud.google.com/terms/cloud-privacy-notice"
+           target="_blank" rel="noopener noreferrer">
+          Google Cloud Privacy
+        </a>
+      </td>
+    </tr>
+
+    <tr>
+      <td><strong>Firebase Analytics</strong></td>
+      <td>
+        Measuring application usage and feature interactions
+        to help understand and improve the Application.
+      </td>
+      <td>
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>
+      </td>
+    </tr>
+
+    <tr>
+      <td><strong>Google Play Integrity / Firebase App Check</strong></td>
+      <td>
+        Helping verify application integrity and protect
+        backend services against abuse.
+      </td>
+      <td>
+        <a href="https://developer.android.com/google/play/integrity"
+           target="_blank" rel="noopener noreferrer">
+          Play Integrity Overview
+        </a>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+
+  <p>
+    These providers process information under their
+    applicable terms, privacy policies, and data
+    processing practices. Their services may also
+    be subject to changes in availability or functionality.
+  </p>
+
+  <!-- 7. Data Sharing -->
+  <h2>7. How Information May Be Shared</h2>
+
+  <p>
+    I do not sell or rent your personal information.
+    Information may be processed or disclosed in
+    the following circumstances:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Service Providers:</strong>
+      With Google and other service providers when
+      necessary to provide Application features,
+      including authentication, cloud synchronization,
+      AI processing, analytics, and security.
+    </li>
+
+    <li>
+      <strong>Legal Requirements:</strong>
+      Where disclosure is required by applicable law,
+      regulation, court order, or a lawful request
+      from an authorized authority.
+    </li>
+
+    <li>
+      <strong>Security and Protection:</strong>
+      Where reasonably necessary to investigate misuse,
+      protect the Application, or protect the rights
+      and safety of users or others.
+    </li>
+  </ul>
+
+  <!-- 8. Permissions -->
+  <h2>8. Application Permissions</h2>
+
+  <p>
+    DueTrack may request Android permissions when
+    you use features that require them.
+  </p>
+
+  <ul>
+    <li>
+      <strong>Microphone:</strong>
+      Used when you choose to record a spoken instruction
+      through the voice assistant.
+    </li>
+
+    <li>
+      <strong>Notifications:</strong>
+      Used to deliver due-date reminders and other
+      relevant Application notifications.
+    </li>
+
+    <li>
+      <strong>Internet Access:</strong>
+      Used for account authentication, cloud
+      synchronization, and online features.
+    </li>
+  </ul>
+
+  <p>
+    You can manage applicable permissions through
+    your Android device settings. Disabling a permission
+    may prevent the related feature from working.
+  </p>
+
+  <!-- 9. Data Retention -->
+  <h2>9. Data Retention</h2>
+
+  <p>
+    Account and transaction information is retained
+    for as long as necessary to provide DueTrack's
+    features, maintain your account, and meet applicable
+    legal or operational requirements.
+  </p>
+
+  <p>
+    Cloud transaction records may remain associated
+    with your account while you continue using
+    cloud synchronization, unless you delete them
+    or request account deletion.
+  </p>
+
+  <p>
+    Information stored locally may remain on your
+    device until it is deleted, the Application's
+    local data is cleared, or an applicable account
+    deletion process is completed.
+  </p>
+
+  <p>
+    Third-party providers may retain information
+    processed through their services according to
+    their own retention policies and applicable
+    legal requirements.
+  </p>
+
+  <!-- 10. Account and Data Deletion -->
+  <h2>10. Account and Data Deletion</h2>
+
+  <p>
+    You can request deletion of your DueTrack account
+    through the account deletion option available
+    within the Application.
+  </p>
+
+  <p>
+    The account deletion process is intended to remove
+    your account and associated cloud records, as well
+    as applicable locally stored information on the
+    device where the deletion process is completed.
+  </p>
+
+  <p>
+    If you have used DueTrack on multiple devices,
+    information stored locally on another device
+    that is offline may not be removed immediately.
+    Such information may remain on that device until
+    it reconnects and the applicable deletion or
+    account invalidation process can be completed.
+  </p>
+
+  <p>
+    Some information may be retained temporarily
+    where required by law or where necessary to
+    address security, technical, or legal matters.
+  </p>
+
+  <p>
+    For detailed instructions about deleting your
+    account, please visit our
+    <a href="account-deletion.html">Account Deletion</a>
+    page.
+  </p>
+
+  <!-- 11. Your Rights and Choices -->
+  <h2>11. Your Privacy Rights and Choices</h2>
+
+  <p>
+    Subject to applicable law, you may have rights
+    regarding your personal information, including
+    the right to:
+  </p>
+
+  <ul>
+    <li>
+      Request information about personal data being processed.
+    </li>
+
+    <li>
+      Request correction of inaccurate information.
+    </li>
+
+    <li>
+      Request deletion of personal information where applicable.
+    </li>
+
+    <li>
+      Withdraw consent where processing is based on consent.
+    </li>
+
+    <li>
+      Raise a privacy concern or grievance about the
+      handling of your information.
+    </li>
+  </ul>
+
+  <p>
+    You can manage and update transaction information
+    through the Application. You can also manage
+    applicable Android permissions through your
+    device settings.
+  </p>
+
+  <p>
+    For privacy-related requests that cannot be
+    completed within the Application, contact the
+    developer using the details in the Contact section.
+    Requests may require verification of your account
+    or identity before action is taken.
+  </p>
+
+  <!-- 12. Children's Privacy -->
+  <h2>12. Children's Privacy</h2>
+
+  <p>
+    DueTrack is not designed or intended to knowingly
+    collect personal information from children in
+    circumstances where such collection is not
+    permitted by applicable law.
+  </p>
+
+  <p>
+    If you believe that a child has provided personal
+    information through DueTrack in circumstances
+    where such processing is not permitted, please
+    contact the developer so the matter can be reviewed.
+  </p>
+
+  <!-- 13. International Processing -->
+  <h2>13. International Data Processing</h2>
+
+  <p>
+    Some third-party service providers used by DueTrack
+    may process or store information on servers located
+    outside your country of residence.
+  </p>
+
+  <p>
+    Where this occurs, the processing and transfer
+    of information will be subject to the applicable
+    provider terms and relevant legal requirements.
+  </p>
+
+  <!-- 14. Changes to This Policy -->
+  <h2>14. Changes to This Privacy Policy</h2>
+
+  <p>
+    This Privacy Policy may be updated from time to time
+    to reflect changes to DueTrack, its features,
+    service providers, or applicable legal requirements.
+  </p>
+
+  <p>
+    When changes are made, the revised policy will
+    be published on this page with an updated
+    effective date. Where appropriate, significant
+    changes may also be communicated through the
+    Application or other reasonable means.
+  </p>
+
+  <p>
+    You are encouraged to review this page periodically
+    to stay informed about how your information is handled.
+  </p>
+
+  <!-- 15. Contact -->
+  <h2>15. Contact Information</h2>
+
+  <p>
+    If you have questions, privacy concerns, or requests
+    regarding your personal information, you can contact
+    the developer using the details below.
+  </p>
+
+  <div class="card card-elevated">
+    <p>
+      <strong>Developer:</strong> Muhammed Suhail<br>
+      <strong>Application:</strong> DueTrack<br>
+      <strong>Support Email:</strong>
+      <a href="mailto:suhailmuhammed8086.dev@gmail.com">
+        suhailmuhammed8086.dev@gmail.com
+      </a><br>
+      <strong>Location:</strong> India
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 DueTrack | Muhammed Suhail. All rights reserved.</p>
+</footer>
 
 </body>
 </html>

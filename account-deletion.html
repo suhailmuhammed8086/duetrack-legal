@@ -3,179 +3,229 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Account Deletion Guide - DueTrack</title>
-  <meta name="description" content="Clear instructions on how to permanently delete your DueTrack account, what data is deleted, and multi-device session handling.">
+  <title>Account Deletion - DueTrack</title>
+  <meta name="description" content="Learn how to delete your DueTrack account, request deletion when you cannot access the app, and understand what happens to your data.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="brand-link">
-        DueTrack <span class="brand-badge">Legal</span>
-      </a>
-      <nav class="nav-menu">
-        <a href="index.html">Overview</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-of-service.html">Terms of Service</a>
-        <a href="account-deletion.html" class="active">Account Deletion</a>
-      </nav>
-    </div>
-  </header>
+<header class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="brand-link">
+      DueTrack <span class="brand-badge">Legal</span>
+    </a>
+    <nav class="nav-menu">
+      <a href="index.html">Overview</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+      <a href="account-deletion.html" class="active">Account Deletion</a>
+    </nav>
+  </div>
+</header>
 
-  <main class="main-container">
-    <section class="page-header">
-      <h1 class="page-title">Account Deletion Policy & Guide</h1>
-      <p class="page-subtitle">Learn how to permanently delete your DueTrack account and understand complete data erasure.</p>
-      <div class="meta-bar">
-        <span>Effective Date: <span class="placeholder">[EFFECTIVE_DATE]</span></span>
-        <span>Developer: <span class="placeholder">[DEVELOPER_NAME]</span></span>
-      </div>
-    </section>
-
-    <!-- 1. Introduction -->
-    <h2>1. Introduction</h2>
-    <div class="card card-highlight">
-      <p>
-        DueTrack provides full control over your personal data. You can permanently delete your account and remove all your transaction data at any time directly within the application.
-      </p>
-      <p>
-        <strong>Permanent Action:</strong> Account deletion is permanent and cannot be undone. Once deleted, your account credentials and transaction history cannot be restored.
-      </p>
-    </div>
-
-    <!-- 2. How to Delete Your Account -->
-    <h2>2. How to Delete Your Account (In-App Procedure)</h2>
-    <p>Follow these steps inside the DueTrack Android app to delete your account:</p>
-
-    <div class="card card-elevated">
-      <ol style="margin-bottom: 0; padding-left: 20px;">
-        <li>Open the <strong>DueTrack</strong> application on your Android device.</li>
-        <li>Tap the <strong>Profile</strong> icon in the top bar to open your settings.</li>
-        <li>Scroll to the bottom of the Profile screen and tap the red <strong>Delete Account</strong> button.</li>
-        <li>Review the warning message and tap <strong>Proceed to Verification</strong>.</li>
-        <li>
-          <strong>Identity Verification:</strong>
-          <ul>
-            <li><strong>Email/Password Accounts:</strong> Enter your current password.</li>
-            <li><strong>Google Sign-In Accounts:</strong> Complete Google re-authentication.</li>
-          </ul>
-        </li>
-        <li>Confirm deletion. DueTrack will permanently delete your account and erase all records.</li>
-      </ol>
-    </div>
-
-    <p>
-      <em>Why Identity Verification is Required:</em> To prevent accidental or unauthorized deletion, DueTrack requires you to re-authenticate before confirming deletion.
+<main class="main-container">
+  <section class="page-header">
+    <h1 class="page-title">Account Deletion</h1>
+    <p class="page-subtitle">
+      Instructions for deleting your DueTrack account and understanding what happens to your personal information and transaction records.
     </p>
-
-    <!-- 3. What Data Will Be Deleted -->
-    <h2>3. What Data Will Be Deleted</h2>
-    <p>When you delete your account, the following data is permanently erased:</p>
-
-    <table>
-      <thead>
-        <tr>
-          <th>Data Category</th>
-          <th>Location</th>
-          <th>Deletion Result</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Account Credentials</strong></td>
-          <td>Firebase Authentication</td>
-          <td>Permanently Deleted</td>
-        </tr>
-        <tr>
-          <td><strong>Cloud Transactions</strong></td>
-          <td>Cloud Firestore</td>
-          <td>Permanently Erased</td>
-        </tr>
-        <tr>
-          <td><strong>Deleted Transaction History</strong></td>
-          <td>Cloud Firestore</td>
-          <td>Permanently Erased</td>
-        </tr>
-        <tr>
-          <td><strong>Sync Metadata</strong></td>
-          <td>Cloud Firestore</td>
-          <td>Permanently Erased</td>
-        </tr>
-        <tr>
-          <td><strong>Local Transactions & Recycle Bin</strong></td>
-          <td>Device Local Storage</td>
-          <td>Wiped Immediately</td>
-        </tr>
-        <tr>
-          <td><strong>Local Settings & Preferences</strong></td>
-          <td>Device Local Storage</td>
-          <td>Wiped Immediately</td>
-        </tr>
-        <tr>
-          <td><strong>Reminders & Background Tasks</strong></td>
-          <td>Android Device Alarms</td>
-          <td>Cancelled Immediately</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <!-- 4. What Happens on Other Devices -->
-    <h2>4. What Happens on Other Devices</h2>
-    <p>
-      If you are signed into DueTrack on multiple Android devices:
-    </p>
-    <ul>
-      <li>Upon account deletion, cloud database records are deleted immediately.</li>
-      <li>When a secondary device attempts its next cloud sync, DueTrack detects that the account is no longer active.</li>
-      <li>The secondary device stops synchronization before uploading any local data.</li>
-      <li>The secondary device cancels all active reminder alarms, clears its local cache, signs out, and displays a message: <code>"Your account is no longer available. Please sign in with another account."</code></li>
-    </ul>
-
-    <!-- 5. Processing Time -->
-    <h2>5. Processing Time</h2>
-    <p>
-      Account deletion executed through the in-app procedure takes effect <strong>immediately</strong>. All cloud data is erased during the process, and local storage on your device is wiped instantly.
-    </p>
-
-    <!-- 6. Data Retention Exceptions -->
-    <h2>6. Data Retention Exceptions</h2>
-    <p>
-      DueTrack does not retain personal financial or transaction backups after account deletion. Anonymous, aggregated usage statistics (such as total app visits logged in Google Analytics) do not identify individual users or transaction details.
-    </p>
-
-    <!-- 7. Alternative Deletion Requests -->
-    <h2>7. Alternative Deletion Requests (App Access Unavailable)</h2>
-    <p>
-      If you cannot access the DueTrack application (for example, if your device is lost or damaged), you may submit an email deletion request:
-    </p>
-
-    <div class="card card-elevated">
-      <p>
-        Send an email from your registered DueTrack email address to:<br>
-        <strong>Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder">[SUPPORT_EMAIL]</span></a><br>
-        <strong>Subject:</strong> <code>Account Deletion Request - DueTrack</code>
-      </p>
-      <p>
-        Please include your full registered email address. Manual deletion requests are processed within <strong>7 business days</strong> after verifying account ownership.
-      </p>
+    <div class="meta-bar">
+      <span>Effective Date: <span>29 November 2026</span></span>
+      <span>Developer: <span>Muhammed Suhail</span></span>
     </div>
+  </section>
 
-    <!-- 8. Contact Information -->
-    <h2>8. Contact Information</h2>
-    <p>For questions or assistance regarding account deletion, please contact:</p>
-    <div class="card card-elevated">
-      <p>
-        <strong>Developer:</strong> <span class="placeholder">[DEVELOPER_NAME]</span><br>
-        <strong>Support Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder">[SUPPORT_EMAIL]</span></a><br>
-        <strong>Address:</strong> <span class="placeholder">[BUSINESS_ADDRESS_IF_APPLICABLE]</span>
-      </p>
-    </div>
-  </main>
+  <!-- 1. Introduction -->
+  <h2>1. Introduction</h2>
+  <div class="card card-highlight">
+    <p>
+      DueTrack allows you to permanently delete your account and request the deletion of information associated with it.
+      You can initiate account deletion directly from the Android application.
+    </p>
+    <p>
+      <strong>Important:</strong> Account deletion is permanent. Once the deletion process is completed, your account and associated transaction records cannot be recovered through DueTrack.
+    </p>
+  </div>
 
-  <footer>
-    <p>&copy; DueTrack | <span class="placeholder">[DEVELOPER_NAME]</span>. All rights reserved.</p>
-  </footer>
+  <!-- 2. How to Delete Your Account -->
+  <h2>2. How to Delete Your Account</h2>
+  <p>
+    You can initiate account deletion from within the DueTrack Android application by following these steps:
+  </p>
+
+  <div class="card card-elevated">
+    <ol style="margin-bottom: 0; padding-left: 20px;">
+      <li>Open the <strong>DueTrack</strong> application.</li>
+      <li>Tap the <strong>Profile</strong> icon in the top bar.</li>
+      <li>Scroll to the bottom of the Profile screen and tap <strong>Delete Account</strong>.</li>
+      <li>Review the deletion warning and tap <strong>Proceed to Verification</strong>.</li>
+      <li>
+        Complete identity verification:
+        <ul>
+          <li><strong>Email and Password:</strong> Enter your current account password.</li>
+          <li><strong>Google Sign-In:</strong> Complete the Google re-authentication process.</li>
+        </ul>
+      </li>
+      <li>Review the final confirmation and confirm account deletion.</li>
+    </ol>
+  </div>
+
+  <p>
+    <strong>Why is verification required?</strong>
+    Re-authentication helps protect your account against unauthorized or accidental deletion. You must verify your identity before the deletion request can proceed.
+  </p>
+
+  <!-- 3. Data Deleted -->
+  <h2>3. What Happens to Your Data?</h2>
+  <p>
+    Account deletion is intended to remove the account information and records associated with your DueTrack account, including the following:
+  </p>
+
+  <table>
+    <thead>
+    <tr>
+      <th>Data Category</th>
+      <th>Storage Location</th>
+      <th>Deletion Effect</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td><strong>Account Information</strong></td>
+      <td>Firebase Authentication</td>
+      <td>Your DueTrack authentication account is deleted.</td>
+    </tr>
+    <tr>
+      <td><strong>Transaction Records</strong></td>
+      <td>Cloud Firestore</td>
+      <td>Cloud transaction records associated with your account are deleted.</td>
+    </tr>
+    <tr>
+      <td><strong>Deleted Transaction Records</strong></td>
+      <td>Cloud Firestore</td>
+      <td>Associated deleted-record and recovery information is deleted.</td>
+    </tr>
+    <tr>
+      <td><strong>Synchronization Information</strong></td>
+      <td>Cloud Firestore</td>
+      <td>Associated synchronization records and metadata are deleted.</td>
+    </tr>
+    <tr>
+      <td><strong>Local Transactions and Recycle Bin</strong></td>
+      <td>Your Android Device</td>
+      <td>Local records are cleared as part of the deletion process on the device where deletion is performed.</td>
+    </tr>
+    <tr>
+      <td><strong>Local Settings and Preferences</strong></td>
+      <td>Your Android Device</td>
+      <td>DueTrack preferences stored on that device are cleared as part of the deletion process.</td>
+    </tr>
+    <tr>
+      <td><strong>Reminders and Background Tasks</strong></td>
+      <td>Your Android Device</td>
+      <td>DueTrack reminders and scheduled background work are cancelled as part of the deletion process.</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <!-- 4. Other Devices -->
+  <h2>4. What Happens on Your Other Devices?</h2>
+  <p>
+    If you use the same DueTrack account on more than one Android device, deletion may not clear locally stored information on every device at the exact same moment.
+  </p>
+
+  <p>
+    When another device reconnects and DueTrack checks the account's status, the application can detect that the account is no longer available and respond accordingly.
+  </p>
+
+  <ul>
+    <li>The deleted account can no longer be used to authenticate or synchronize data.</li>
+    <li>DueTrack will not continue normal synchronization under the deleted account.</li>
+    <li>The application may clear its locally stored account data and cancel its reminders when it processes the account's deleted status.</li>
+    <li>The user may need to sign in with another account to continue using account-based features.</li>
+  </ul>
+
+  <div class="card card-highlight">
+    <p>
+      <strong>Important:</strong> A device that remains offline may continue to contain locally stored DueTrack information until it reconnects and processes the deletion, or its app data is otherwise removed. If you no longer have access to a device, you should not assume that its local data has already been erased.
+    </p>
+  </div>
+
+  <!-- 5. Processing Time -->
+  <h2>5. Processing Time</h2>
+  <p>
+    Account deletion is initiated after you complete the in-app verification and confirmation steps.
+  </p>
+  <p>
+    The deletion process requires network connectivity to communicate with the services that manage your account and cloud records. The time needed to complete cloud-side deletion may depend on network availability and service processing.
+  </p>
+  <p>
+    Local data on the device where deletion is initiated is handled as part of the deletion process. Other devices may need to reconnect before they can process the account's deleted status and clear their local data.
+  </p>
+
+  <!-- 6. Data Retention -->
+  <h2>6. Data Retention and Exceptions</h2>
+  <p>
+    DueTrack does not intend to retain your transaction history as an active account record after account deletion.
+  </p>
+  <p>
+    Some limited information may remain temporarily in service-provider backups, security logs, or records maintained by third-party services according to their own retention policies. Such information may not be immediately removed when you delete your DueTrack account.
+  </p>
+  <p>
+    Information may also be retained where required by applicable law or where necessary to address security, fraud prevention, or legal obligations.
+  </p>
+  <p>
+    Any retained information will be handled in accordance with applicable requirements and the relevant service providers' policies.
+  </p>
+
+  <!-- 7. Alternative Deletion Requests -->
+  <h2>7. Requesting Deletion Without App Access</h2>
+  <p>
+    If you cannot access the DueTrack application, for example because your device is lost, damaged, or unavailable, you can contact the developer to request assistance with account deletion.
+  </p>
+
+  <div class="card card-elevated">
+    <p>
+      <strong>Support Email:</strong>
+      <a href="mailto:suhailmuhammed8086.dev@gmail.com">suhailmuhammed8086.dev@gmail.com</a>
+    </p>
+    <p>
+      <strong>Suggested Subject:</strong>
+      <code>Account Deletion Request - DueTrack</code>
+    </p>
+    <p>
+      Include the email address associated with your DueTrack account. You may be asked to provide additional information to verify account ownership before a deletion request can be processed.
+    </p>
+    <p>
+      Do not include your password or other sensitive authentication credentials in your email.
+    </p>
+  </div>
+
+  <!-- 8. Contact -->
+  <h2>8. Contact Information</h2>
+  <p>
+    If you have questions about account deletion or need assistance, contact:
+  </p>
+
+  <div class="card card-elevated">
+    <p>
+      <strong>Developer:</strong> Muhammed Suhail<br>
+      <strong>Application:</strong> DueTrack<br>
+      <strong>Support Email:</strong>
+      <a href="mailto:suhailmuhammed8086.dev@gmail.com">suhailmuhammed8086.dev@gmail.com</a><br>
+      <strong>Location:</strong> India
+    </p>
+  </div>
+
+  <p>
+    For more information about how DueTrack handles personal information, please read our
+    <a href="privacy-policy.html">Privacy Policy</a>.
+  </p>
+</main>
+
+<footer>
+  <p>&copy; 2026 DueTrack | Muhammed Suhail. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
