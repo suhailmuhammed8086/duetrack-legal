@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service - DueTrack</title>
-  <meta name="description" content="Terms of Service for the DueTrack Android application governing user accounts, service usage, financial disclaimers, and liability limits.">
+  <meta name="description" content="Terms of Service for the DueTrack Android application governing user accounts, record-keeping disclaimers, and service usage.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <header class="navbar">
     <div class="nav-container">
-      <a href="index.html" class="brand-title">
+      <a href="index.html" class="brand-link">
         DueTrack <span class="brand-badge">Legal</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-menu">
         <a href="index.html">Overview</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html" class="active">Terms of Service</a>
@@ -23,148 +23,136 @@
     </div>
   </header>
 
-  <main class="content-container">
-    <section class="doc-header">
-      <h1 class="doc-title">Terms of Service</h1>
-      <p class="doc-subtitle">Rules, responsibilities, and disclaimers governing your use of the DueTrack mobile application.</p>
-      <div class="meta-info">
-        <span>Effective Date: May 1, 2024</span>
-        <span>Last Updated: May 1, 2024</span>
-        <span>App Package: <code>com.astaTheDev.duetrack</code></span>
+  <main class="main-container">
+    <section class="page-header">
+      <h1 class="page-title">Terms of Service</h1>
+      <p class="page-subtitle">Rules, responsibilities, and legal disclaimers governing your access to and use of DueTrack.</p>
+      <div class="meta-bar">
+        <span>Effective Date: <span class="placeholder">[EFFECTIVE_DATE]</span></span>
+        <span>Developer: <span class="placeholder">[DEVELOPER_NAME]</span></span>
       </div>
     </section>
 
+    <!-- 1. Introduction and Acceptance -->
+    <h2>1. Introduction and Acceptance</h2>
     <div class="card card-highlight">
       <p>
-        Welcome to <strong>DueTrack</strong>. These Terms of Service ("Terms") constitute a legally binding agreement between you ("User" or "you") and <strong><span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span></strong> ("we", "us", or "our") regarding your access to and use of the DueTrack Android application ("Application" or "Service").
+        These Terms of Service ("Terms") constitute a legally binding agreement between you ("User" or "you") and <span class="placeholder">[DEVELOPER_NAME]</span> ("we", "us", or "our") regarding your use of the <strong>DueTrack</strong> Android application ("DueTrack" or the "Service").
       </p>
       <p>
-        By downloading, installing, registering, or using DueTrack, you agree to be bound by these Terms. If you do not agree to these Terms, do not install or use the Application.
+        By downloading, installing, registering, or using DueTrack, you agree to comply with and be bound by these Terms. If you do not agree, please do not use the Application.
       </p>
     </div>
 
-    <h2>1. Important Financial & Legal Disclaimer</h2>
-    <div class="card card-alert">
-      <h3>DueTrack is NOT a Financial Institution</h3>
-      <p>
-        <strong>1.1 Personal Record Utility:</strong> DueTrack is strictly a personal bookkeeping and record-keeping utility intended to assist users in tracking informal, personal loans or IOUs between friends, family members, or personal acquaintances.
-      </p>
-      <p>
-        <strong>1.2 Not a Banking or Payment Service:</strong> DueTrack is <strong>NOT</strong> a bank, financial institution, credit provider, licensed money transmitter, escrow service, or payment processor. DueTrack does <em>not</em> execute financial transactions, transfer money, hold customer funds, calculate legally binding interest rates, or issue debt recovery notices.
-      </p>
-      <p>
-        <strong>1.3 No Binding Legal Evidence:</strong> Records maintained in DueTrack are created entirely by user input and do not constitute legally binding loan agreements, formal promissory notes, tax documentations, or credit report filings.
-      </p>
+    <!-- 2. About DueTrack -->
+    <h2>2. About DueTrack and Important Disclaimers</h2>
+    <p>
+      DueTrack is a personal record-keeping utility designed to help individuals log and track personal, informal loans or debts between acquaintances, friends, and family.
+    </p>
+
+    <div class="card card-warning">
+      <h3>Financial & Banking Disclaimer</h3>
+      <p>Please note the following important limitations regarding DueTrack:</p>
+      <ul>
+        <li><strong>Not a Financial Institution:</strong> DueTrack is <strong>NOT</strong> a bank, lending institution, credit provider, escrow service, or licensed money transmitter.</li>
+        <li><strong>No Payment Processing:</strong> DueTrack does <strong>not</strong> process payments, execute bank transfers, hold money, or collect debts.</li>
+        <li><strong>No Legal Verification:</strong> DueTrack does not independently verify whether any recorded debt is legally valid, enforceable, or accurate.</li>
+        <li><strong>Informal Bookkeeping Only:</strong> Entries created in DueTrack are personal informal notes and do not substitute for formal legal or loan contracts.</li>
+      </ul>
     </div>
 
-    <h2>2. Description of Service & Features</h2>
-    <p>DueTrack provides the following functionality to registered users:</p>
+    <!-- 3. User Accounts -->
+    <h2>3. User Accounts</h2>
+    <p><strong>3.1 Registration:</strong> To use cloud backup and synchronization, you must register an account using Email/Password or Google Sign-In.</p>
+
+    <p><strong>3.2 Account Security:</strong> You are responsible for keeping your login credentials confidential and securing access to your device. You are responsible for all activities conducted under your account.</p>
+
+    <p><strong>3.3 Accurate Information:</strong> You agree to provide accurate information when registering and using the Service.</p>
+
+    <!-- 4. User Responsibilities -->
+    <h2>4. User Responsibilities</h2>
+    <p>When using DueTrack, you agree to:</p>
     <ul>
-      <li>Creation and management of informal <code>LENT</code> and <code>BORROWED</code> records.</li>
-      <li>Tracking repayment status (Paid / Unpaid) and due dates.</li>
-      <li>Automated local system reminder notifications for upcoming repayment deadlines.</li>
-      <li>Multi-device synchronization powered by Firebase Cloud Firestore.</li>
-      <li>Recycle bin management for soft-deleted transaction items.</li>
-      <li>Optional hands-free voice command entry processed via Google Firebase AI (Gemini API).</li>
+      <li>Enter accurate transaction information (names, amounts, reasons, and due dates).</li>
+      <li>Review and verify draft transaction entries generated via the AI Voice Assistant before saving them.</li>
+      <li>Use the Application lawfully and in accordance with these Terms.</li>
+      <li>Not attempt to modify, tamper with, reverse-engineer, or interfere with application binary security, cloud database infrastructure, or API endpoints.</li>
     </ul>
 
-    <h2>3. User Account Responsibilities</h2>
-    <p><strong>3.1 Registration & Authentication:</strong> To use synchronization and cloud features, you must create an account using Email/Password or Google Sign-In.</p>
-    <p><strong>3.2 Account Security:</strong> You are responsible for maintaining the confidentiality of your login credentials. You are fully responsible for all activities that occur under your account.</p>
-    <p><strong>3.3 Accurate Information:</strong> You agree to provide accurate registration information and keep your account details up to date.</p>
-
-    <h2>4. User Responsibility for Data Accuracy</h2>
+    <!-- 5. Transaction Records -->
+    <h2>5. Transaction Records</h2>
     <p>
-      <strong>4.1 Input Accuracy:</strong> You are solely responsible for the accuracy, completeness, and correctness of all transaction entries (including counterparty names, monetary amounts, notes, and due dates) entered into the Application.
-    </p>
-    <p>
-      <strong>4.2 Verification of AI Voice Inputs:</strong> When using the AI Voice Assistant feature, spoken input is interpreted into structured fields using artificial intelligence. You are required to review and verify parsed transaction details before saving them. We are not responsible for errors resulting from voice interpretation or speech recognition mismatches.
+      You retain full control over the transaction entries you create in DueTrack. Because entries are generated entirely by user input, DueTrack is not responsible for errors, omissions, or disputes between individuals regarding recorded amounts or repayment obligations. You should verify important financial details independently.
     </p>
 
-    <h2>5. Synchronization & Offline Functionality</h2>
+    <!-- 6. Cloud Synchronization and Offline Usage -->
+    <h2>6. Cloud Synchronization and Offline Usage</h2>
     <p>
-      <strong>5.1 Offline Mode:</strong> DueTrack supports offline data entry by caching records locally in a Room SQLite database.
+      <strong>6.1 Offline Functionality:</strong> DueTrack allows you to view and record transactions offline. Local changes are saved on your device and synchronized when an internet connection becomes available.
     </p>
     <p>
-      <strong>5.2 Cloud Synchronization:</strong> Local records are synchronized with Firebase Cloud Firestore when internet connectivity is established.
-    </p>
-
-    <div class="card card-elevated">
-      <h3>Automatic Date & Time Requirement</h3>
-      <p>
-        DueTrack relies on accurate timestamps to resolve synchronization conflicts between multiple devices.
-      </p>
-      <p>
-        <strong>Device Clock Conflict:</strong> If your Android device's <em>"Automatic date & time"</em> setting is disabled and your device clock is manually altered or inaccurate, transaction timestamps may become corrupted, resulting in sync failures or unintended data overwrites.
-      </p>
-      <p>
-        We strongly recommend keeping <strong>Automatic Date & Time enabled</strong> in Android System Settings. DueTrack provides an in-app warning dialog when manually configured time is detected.
-      </p>
-    </div>
-
-    <h2>6. Account Deletion and Session Termination</h2>
-    <p>
-      <strong>6.1 User-Initiated Deletion:</strong> You may delete your account at any time via <code>Profile -> Delete Account</code> inside the application.
-    </p>
-
-    <p>
-      <strong>6.2 Immediate Data Erasure:</strong> Account deletion permanently purges all cloud database records from Cloud Firestore, deletes your Firebase Authentication profile, and wipes local database storage.
-    </p>
-
-    <p>
-      <strong>6.3 Session Invalidation:</strong> For security and data protection, when an account is deleted on one device, any secondary active session on other devices will be invalidated automatically during the next synchronization check.
-    </p>
-
-    <h2>7. Prohibited Uses</h2>
-    <p>You agree not to use DueTrack to:</p>
-    <ul>
-      <li>Engage in illegal financial activities, money laundering, extortion, or fraudulent loan schemes.</li>
-      <li>Harass, threaten, or intimidate third parties regarding informal debts.</li>
-      <li>Attempt to reverse-engineer, decompile, or tamper with the application binary, Firebase APIs, or App Check security mechanisms.</li>
-      <li>Interfere with or disrupt cloud servers, network connections, or database security rules.</li>
-    </ul>
-
-    <h2>8. Intellectual Property</h2>
-    <p>
-      All rights, title, and interest in and to the DueTrack mobile application—including code, design system, graphics, branding, and user interface elements—remain the exclusive property of <span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span> and its licensors.
-    </p>
-
-    <h2>9. Service Modifications & Availability</h2>
-    <p>
-      We reserve the right to update, modify, suspend, or discontinue any feature or part of the Service at any time with or without prior notice. We shall not be liable to you or any third party for any modification, suspension, or discontinuance of the Service.
-    </p>
-
-    <h2>10. Disclaimer of Warranties</h2>
-    <p>
-      THE APPLICATION IS PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT.
+      <strong>6.2 Service Dependency:</strong> Cloud synchronization depends on active internet connectivity and third-party service availability (Google Firebase). Sync delays or temporary unavailability may occur depending on network conditions.
     </p>
     <p>
-      WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, TIMELY, SECURE, ERROR-FREE, OR THAT CLOUD SYNCHRONIZATION WILL OPERATE WITHOUT CONFLICTS OR DATA LOSS.
+      <strong>6.3 Device Clock Setting Recommendation:</strong> DueTrack uses precise timestamps to resolve sync conflicts between multiple devices. We recommend keeping <strong>Automatic Date & Time enabled</strong> in Android System Settings to prevent timestamp inaccuracies.
     </p>
 
+    <!-- 7. AI and Voice Features -->
+    <h2>7. AI and Voice Features</h2>
+    <p>
+      DueTrack offers an optional AI voice assistant to help parse spoken commands into transaction fields using Google Firebase AI (Gemini). Automated speech recognition and artificial intelligence interpretation may occasionally misinterpret names or numbers. You are required to double-check draft transaction fields before confirming.
+    </p>
+
+    <!-- 8. Notifications and Reminders -->
+    <h2>8. Notifications and Reminders</h2>
+    <p>
+      DueTrack provides local due date reminder notifications on your Android device. Delivery of local notifications depends on your Android OS settings, battery optimization policies, and notification permissions. DueTrack cannot guarantee notification delivery at an exact second.
+    </p>
+
+    <!-- 9. Availability and Modifications -->
+    <h2>9. Availability and Modifications</h2>
+    <p>
+      We reserve the right to modify, update, suspend, or discontinue any aspect of DueTrack at any time with or without prior notice. We are not liable for any modification, suspension, or discontinuation of the Service.
+    </p>
+
+    <!-- 10. Account Suspension and Termination -->
+    <h2>10. Account Termination and Deletion</h2>
+    <p>
+      <strong>10.1 User Deletion:</strong> You may delete your account at any time via <code>Profile -> Delete Account</code> inside the application. Account deletion permanently erases your cloud and local records.
+    </p>
+    <p>
+      <strong>10.2 Termination for Abuse:</strong> We reserve the right to suspend or terminate your account if you violate these Terms or engage in fraudulent or abusive activities.
+    </p>
+
+    <!-- 11. Limitation of Liability -->
     <h2>11. Limitation of Liability</h2>
     <p>
-      TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL <span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span> BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES—INCLUDING LOSS OF PROFITS, LOSS OF DATA, FINANCIAL LOSSES, OR DISPUTES BETWEEN INDIVIDUALS—ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE APPLICATION.
+      TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, DUETRACK IS PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND.
     </p>
-
-    <h2>12. Governing Law & Jurisdiction</h2>
     <p>
-      These Terms shall be governed by and construed in accordance with the laws of <span class="placeholder-badge">[GOVERNING_JURISDICTION]</span>, without regard to its conflict of law provisions. Any legal action or proceeding arising under these Terms shall be instituted exclusively in courts located in <span class="placeholder-badge">[GOVERNING_JURISDICTION]</span>.
+      IN NO EVENT SHALL <span class="placeholder">[DEVELOPER_NAME]</span> BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR FINANCIAL LOSSES—INCLUDING UNRECORDED DEBTS, DISPUTES BETWEEN INDIVIDUALS, OR DATA LOSS—RESULTING FROM YOUR USE OF OR INABILITY TO USE THE SERVICE.
     </p>
 
+    <!-- 12. Changes to Terms -->
+    <h2>12. Changes to These Terms</h2>
+    <p>
+      We may update these Terms periodically. Revised terms will be posted on this page with an updated effective date. Continued use of DueTrack after changes are published constitutes your acceptance of the updated Terms.
+    </p>
+
+    <!-- 13. Contact Information -->
     <h2>13. Contact Information</h2>
-    <p>For questions or inquiries regarding these Terms of Service, please contact:</p>
+    <p>If you have questions regarding these Terms of Service, please contact us at:</p>
     <div class="card card-elevated">
       <p>
-        <strong>Developer/Entity:</strong> <span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span><br>
-        <strong>Legal Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder-badge">[SUPPORT_EMAIL]</span></a><br>
-        <strong>Location:</strong> <span class="placeholder-badge">[PHYSICAL_ADDRESS_OR_LOCATION]</span>
+        <strong>Developer:</strong> <span class="placeholder">[DEVELOPER_NAME]</span><br>
+        <strong>Support Email:</strong> <a href="mailto:[SUPPORT_EMAIL]"><span class="placeholder">[SUPPORT_EMAIL]</span></a><br>
+        <strong>Jurisdiction:</strong> <span class="placeholder">[APPLICABLE_JURISDICTION]</span>
       </p>
     </div>
   </main>
 
   <footer>
-    <p>&copy; 2024 <span class="placeholder-badge">[LEGAL_ENTITY_OR_DEVELOPER_NAME]</span>. All rights reserved. | DueTrack Android App</p>
+    <p>&copy; DueTrack | <span class="placeholder">[DEVELOPER_NAME]</span>. All rights reserved.</p>
   </footer>
 
 </body>
